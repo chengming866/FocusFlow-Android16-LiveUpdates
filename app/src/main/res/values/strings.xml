@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusFlow</string>
+    <string name="notification_channel_name">专注进行中</string>
+    <string name="notification_channel_description">在状态栏和锁屏中显示当前专注进度</string>
+</resources>
