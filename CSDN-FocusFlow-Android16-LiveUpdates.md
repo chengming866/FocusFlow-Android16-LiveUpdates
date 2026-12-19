@@ -59,19 +59,19 @@ FocusFlow 主要包含以下功能：
 
 首页采用深色计时卡片，配合亮绿色进度环和简洁的统计区域。
 
-![FocusFlow 首页](screenshots/01-home.png)
+![FocusFlow 首页](https://cdn.jsdelivr.net/gh/chengming866/FocusFlow-Android16-LiveUpdates@main/screenshots/01-home.png)
 
 ### 4.2 专注进行中
 
 开始 5 分钟专注后，倒计时、进度环和按钮状态同步更新。
 
-![专注进行中](screenshots/05-focus-running.png)
+![专注进行中](https://cdn.jsdelivr.net/gh/chengming866/FocusFlow-Android16-LiveUpdates@main/screenshots/05-focus-running.png)
 
 ### 4.3 Android 16 ProgressStyle 富进度通知
 
 下图为 Android 16、API 36 模拟器中的实际通知栏截图。通知使用 `Notification.ProgressStyle`，显示实时剩余时间、进度轨道、进度位置图标以及暂停、结束操作。它是实际运行结果，不是界面设计稿。
 
-![Android 16 Live Updates 通知](screenshots/04-live-update-notification.png)
+![Android 16 Live Updates 通知](https://cdn.jsdelivr.net/gh/chengming866/FocusFlow-Android16-LiveUpdates@main/screenshots/04-live-update-notification.png)
 
 本次实测确认了 `Notification$ProgressStyle` 模板和通知栏富进度效果。由于模拟器没有暴露系统实时活动提升设置页，本文不把 `FLAG_PROMOTED_ONGOING` 或 `canPostPromotedNotifications() == true` 作为已验证结论。
 
@@ -79,13 +79,13 @@ FocusFlow 主要包含以下功能：
 
 统计页展示累计分钟、完成次数、连续天数以及最近 7 天的专注柱状图。
 
-![专注统计](screenshots/02-stats.png)
+![专注统计](https://cdn.jsdelivr.net/gh/chengming866/FocusFlow-Android16-LiveUpdates@main/screenshots/02-stats.png)
 
 ### 4.5 设置页
 
 设置页展示通知权限、平台能力说明、运行设备和本项目使用的 Android 16 技术节点。系统是否将通知提升到更高展示层级，由设备实现和用户通知设置决定。
 
-![应用设置](screenshots/03-settings.png)
+![应用设置](https://cdn.jsdelivr.net/gh/chengming866/FocusFlow-Android16-LiveUpdates@main/screenshots/03-settings.png)
 
 ## 五、开发环境与工程配置
 
